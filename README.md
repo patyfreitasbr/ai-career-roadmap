@@ -61,13 +61,6 @@ Este projeto demonstra o uso de **agentes de IA** para planejamento estratégico
 
 ---
 
-## 🔗 Contato / Referências
-
-- Site do usuário: [Seu site aqui]  
-- LinkedIn: [Seu LinkedIn aqui]  
-- Ferramentas utilizadas: ChatGPT (Agent 1 & Agent 2), Google Workspace, DIO, plataformas de IA generativa
-
-
 ## Contato
 
 👩‍💻 Patrícia Freitas  
